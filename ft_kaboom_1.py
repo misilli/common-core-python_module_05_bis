@@ -1,4 +1,4 @@
-def ft_kabom_1() -> None:
+def ft_kaboom_1() -> None:
     print("=== Kaboom 1 ===")
     print("Access to alchemy/grimoire/dark_spellbook.py directly")
     print("Test import now - THIS WILL RAISE AN UNCAUGHT EXCEPTION")
@@ -9,4 +9,4 @@ def ft_kabom_1() -> None:
 
 
 if __name__ == "__main__":
-    ft_kabom_1()
+    ft_kaboom_1()
